@@ -17,9 +17,9 @@ const Navbar = () => {
     }
 
   return (
-    <div className='bg-blue-300 flex items-center justify-between py-5 font-medium'>
+    <div className='flex items-center justify-between py-5 font-medium'>
       
-      <Link to='/'><img src={assets.lp_img} className='w-36 filter brightness-150' alt="Clickwell Logo" /></Link>
+      <Link to='/'><img src={assets.logo} className='w-36' alt="" /></Link>
 
       <ul className='hidden sm:flex gap-5 text-sm text-gray-700'>
         

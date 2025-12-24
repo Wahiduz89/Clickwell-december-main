@@ -9,15 +9,15 @@ const LatestCollection = () => {
     const [latestProducts,setLatestProducts] = useState([]);
 
     useEffect(()=>{
-        setLatestProducts(products.slice(0,20));
+        setLatestProducts(products.slice(0,10));
     },[products])
 
   return (
     <div className='my-10'>
       <div className='text-center py-8 text-3xl'>
           <Title text1={'LATEST'} text2={'COLLECTIONS'} />
-          <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-black'>
-          ROCK BOTTOM PRICES | MIN. 60% OFF
+          <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-600'>
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the.
           </p>
       </div>
 
